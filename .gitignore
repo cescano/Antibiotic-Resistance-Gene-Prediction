@@ -1,0 +1,32 @@
+# Ignore the resfinder database
+data/raw/resfinder_db/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Large files
+models/
+results/
+*.fasta
+*.fastq
+*.fa
+*.h5
+*.pkl
+*.joblib
+data/
